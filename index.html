@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Rakshita Jagadeesh Bendigeri</title>
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2545'/%3E%3Ctext x='50%25' y='55%25' font-family='Arial,sans-serif' font-size='22' font-weight='bold' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle'%3ERJB%3C/text%3E%3C/svg%3E">
+  <!-- Google Font (falls back to clean system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Shared CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <!-- Brand / Logo -->
+      <a href="index.html" class="brand">
+        <span class="brand-monogram">RJB</span>
+        <span>Rakshita J. Bendigeri</span>
+      </a>
+
+      <!-- Mobile Hamburger Menu Button -->
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== DISMISSIBLE WELCOME BAR (jQuery) ==================== -->
+  <div class="welcome-bar" id="welcomeBar" role="status">
+    <div class="container welcome-bar-inner">
+      <span><strong>Welcome!</strong> Thank you for visiting Rakshita Jagadeesh Bendigeri's portfolio website. Explore the Resume, Bio-data, and Contact pages.</span>
+      <button type="button" class="welcome-close" id="closeWelcome" aria-label="Close welcome notice">&times;</button>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+
+    <!-- 1. Hero / Welcome Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <!-- Left Column: Introduction & Action Buttons -->
+        <div class="hero-text">
+          <div class="greeting-badge" id="timeGreeting">Welcome to My Portfolio</div>
+          <h1>Hello, I'm <span>Rakshita Jagadeesh Bendigeri</span></h1>
+          <p class="hero-subtitle">Bachelor of Engineering &bull; Computer Science and Engineering</p>
+          <p class="hero-meta">PES Institute of Technology and Management &bull; 5th Semester</p>
+          <p class="hero-intro">
+            Hello! I am Rakshita Jagadeesh Bendigeri, a 5th-semester Computer Science and Engineering
+            student at PES Institute of Technology and Management. I am interested in programming,
+            web development and database management. I enjoy learning new technologies and developing
+            projects that solve real-world problems.
+          </p>
+
+          <!-- Primary Call-to-Action Buttons -->
+          <div class="hero-buttons">
+            <a href="resume.html" class="btn btn-primary">View Resume</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+            <button type="button" class="btn btn-accent" id="sayHelloBtn">Say Hello</button>
+          </div>
+
+          <!-- Interactive Greeting Box (toggled smoothly with jQuery) -->
+          <div class="hello-box" id="helloBox">
+            <strong>Nice to meet you!</strong> Feel free to browse my academic details on the
+            <a href="resume.html">Resume</a> page, personal profile on the
+            <a href="biodata.html">Bio-data</a> page, or reach out via the
+            <a href="contact.html">Contact</a> page.
+          </div>
+        </div>
+
+        <!-- Right Column: Profile Photo -->
+        <div class="hero-photo-wrap">
+          <div class="photo-frame">
+            <img src="images/profile.jpg" alt="Profile photo of Rakshita Jagadeesh Bendigeri">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Career Objective Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Career Objective</h2>
+          <p>My academic focus and professional aspiration in technology.</p>
+          <div class="section-line"></div>
+        </div>
+
+        <article class="card objective-card reveal">
+          <p>
+            To build a successful career in the field of technology by applying my technical
+            knowledge, improving my programming skills and gaining practical experience.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Academic Highlights Strip -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <div class="stat-box">
+            <div class="stat-value">B.E.</div>
+            <div class="stat-label">Bachelor of Engineering</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">CSE</div>
+            <div class="stat-label">Computer Science &amp; Engineering</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">5th</div>
+            <div class="stat-label">Current Semester</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">PESITM</div>
+            <div class="stat-label">PES Institute of Tech &amp; Mgmt</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Explore Pages Overview Cards -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Explore My Website</h2>
+          <p>Navigate through all sections of my multi-page Resume and Bio-data website.</p>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="grid-3">
+          <!-- Resume Card -->
+          <article class="card card-hover overview-card reveal">
+            <div>
+              <div class="overview-icon" aria-hidden="true">&#128196;</div>
+              <h3>Resume</h3>
+              <p>View my career objective, education, technical skills, academic projects, and strengths.</p>
+            </div>
+            <div>
+              <a href="resume.html" class="btn btn-primary btn-sm">Open Resume</a>
+            </div>
+          </article>
+
+          <!-- Bio-data Card -->
+          <article class="card card-hover overview-card reveal">
+            <div>
+              <div class="overview-icon" aria-hidden="true">&#128100;</div>
+              <h3>Bio-data</h3>
+              <p>View my personal and academic profile, about me summary, and career interests.</p>
+            </div>
+            <div>
+              <a href="biodata.html" class="btn btn-primary btn-sm">Open Bio-data</a>
+            </div>
+          </article>
+
+          <!-- Contact Card -->
+          <article class="card card-hover overview-card reveal">
+            <div>
+              <div class="overview-icon" aria-hidden="true">&#9993;</div>
+              <h3>Contact</h3>
+              <p>Get in touch with me directly via email or send a message using the contact form.</p>
+            </div>
+            <div>
+              <a href="contact.html" class="btn btn-primary btn-sm">Contact Me</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="brand">
+          <span class="brand-monogram">RJB</span>
+          <span>Rakshita Jagadeesh Bendigeri</span>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Rakshita Jagadeesh Bendigeri &bull; Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button (shown smoothly with jQuery) -->
+  <button type="button" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <!-- jQuery Library (CDN) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <!-- Custom JavaScript & jQuery File -->
+  <script src="script.js"></script>
+</body>
+</html>

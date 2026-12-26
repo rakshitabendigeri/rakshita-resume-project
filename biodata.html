@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-data | Rakshita Jagadeesh Bendigeri</title>
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2545'/%3E%3Ctext x='50%25' y='55%25' font-family='Arial,sans-serif' font-size='22' font-weight='bold' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle'%3ERJB%3C/text%3E%3C/svg%3E">
+  <!-- Google Font (falls back to clean system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Shared CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-monogram">RJB</span>
+        <span>Rakshita J. Bendigeri</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html" class="active">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE BANNER ==================== -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Bio-data</h1>
+      <p>Personal and academic details of Rakshita Jagadeesh Bendigeri.</p>
+      <div class="banner-actions">
+        <button type="button" class="btn btn-light btn-sm js-print-btn">Print Bio-data</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="section">
+    <div class="container resume-stack">
+
+      <!-- 1. Personal & Academic Information Card -->
+      <article class="card reveal">
+        <div class="biodata-header-strip">
+          <img src="images/profile.jpg" alt="Profile photo of Rakshita Jagadeesh Bendigeri" class="biodata-thumb">
+          <div>
+            <h2>Rakshita Jagadeesh Bendigeri</h2>
+            <p>Bachelor of Engineering &bull; Computer Science and Engineering &bull; 5th Semester</p>
+          </div>
+        </div>
+
+        <h2 class="card-title">
+          <span class="title-icon" aria-hidden="true">&#128100;</span>
+          Personal &amp; Academic Details
+        </h2>
+
+        <table class="info-table">
+          <tbody>
+            <tr>
+              <th scope="row">Full Name</th>
+              <td>Rakshita Jagadeesh Bendigeri</td>
+            </tr>
+            <tr>
+              <th scope="row">Course</th>
+              <td>Bachelor of Engineering</td>
+            </tr>
+            <tr>
+              <th scope="row">Branch</th>
+              <td>Computer Science and Engineering</td>
+            </tr>
+            <tr>
+              <th scope="row">College</th>
+              <td>PES Institute of Technology and Management</td>
+            </tr>
+            <tr>
+              <th scope="row">Semester</th>
+              <td>5th Semester</td>
+            </tr>
+            <tr>
+              <th scope="row">Email</th>
+              <td><a href="mailto:rakshitabendigeri28@gmail.com">rakshitabendigeri28@gmail.com</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+
+      <!-- 2. About Me -->
+      <article class="card objective-card reveal">
+        <h2 class="card-title">
+          <span class="title-icon" aria-hidden="true">&#128221;</span>
+          About Me
+        </h2>
+        <p>
+          I am an enthusiastic Computer Science and Engineering student interested in learning new
+          technologies, programming and software development. I enjoy working on academic projects
+          and continuously improving my technical knowledge.
+        </p>
+      </article>
+
+      <!-- 3. Career Interests -->
+      <article class="card reveal">
+        <h2 class="card-title">
+          <span class="title-icon" aria-hidden="true">&#11088;</span>
+          Career Interests
+        </h2>
+        <div class="interest-grid">
+          <div class="interest-card">Software Development</div>
+          <div class="interest-card">Web Development</div>
+          <div class="interest-card">Database Management</div>
+        </div>
+      </article>
+
+      <!-- 4. Declaration (with jQuery Toggle Button) -->
+      <article class="card reveal">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 0.6rem;">
+          <h2 class="card-title" style="margin-bottom: 0; border-bottom: none; padding-bottom: 0;">
+            <span class="title-icon" aria-hidden="true">&#9997;</span>
+            Declaration
+          </h2>
+          <button type="button" class="btn btn-secondary btn-sm no-print" id="toggleDeclarationBtn">Hide Declaration</button>
+        </div>
+
+        <div class="declaration-body" id="declarationBody" style="border-top: 2px solid var(--blue-light); padding-top: 1rem;">
+          <p style="color: var(--text-main);">
+            I hereby declare that the information provided above is true and correct to the best of
+            my knowledge and belief.
+          </p>
+          <div class="signature-row">
+            <div style="margin-left: auto; text-align: right;">
+              <p><strong>Signature</strong></p>
+              <p>Rakshita Jagadeesh Bendigeri</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="brand">
+          <span class="brand-monogram">RJB</span>
+          <span>Rakshita Jagadeesh Bendigeri</span>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Rakshita Jagadeesh Bendigeri &bull; Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+  <!-- jQuery Library (CDN) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <!-- Custom JavaScript & jQuery File -->
+  <script src="script.js"></script>
+</body>
+</html>
